@@ -1,13 +1,13 @@
 # AVADO Vaultwarden
 
 `vaultwarden.avado.dnp.dappnode.eth`: [Vaultwarden](https://github.com/dani-garcia/vaultwarden)
-1.37.5, a password manager server that works with the official Bitwarden apps and browser
+1.38.0, a password manager server that works with the official Bitwarden apps and browser
 extensions, packaged for AVADO.
 
 - Page: **https://vaultwarden.my.ava.do** (http redirects to https: the web vault only works on a
   secure page).
 - Data: the `data` volume (`/data`: the SQLite database, attachments, the server's keys).
-- Image: the official `vaultwarden/server:1.37.5-alpine`, pinned by digest, plus a small nginx in
+- Image: the official `vaultwarden/server:1.38.0-alpine`, pinned by digest, plus a small nginx in
   front of it for HTTPS.
 
 ## How it is put together

@@ -1,7 +1,7 @@
 version: '3.4'
 services:
   vaultwarden.avado.dnp.dappnode.eth:
-    image: 'vaultwarden.avado.dnp.dappnode.eth:0.1.0'
+    image: 'vaultwarden.avado.dnp.dappnode.eth:0.1.1'
     build:
       context: ./build
     volumes:
